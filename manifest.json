@@ -1,0 +1,9 @@
+{
+    "id":  "heading-scout",
+    "name":  "Heading Scout",
+    "minAppVersion":  "1.5.0",
+    "description":  "Find Markdown notes without headings.",
+    "author":  "Wave879",
+    "isDesktopOnly":  false,
+    "version":  "0.1.0"
+}
